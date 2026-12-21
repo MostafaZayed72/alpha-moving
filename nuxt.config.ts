@@ -9,7 +9,7 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     public: {
-      siteUrl: 'https://alpha-moving.com',
+      siteUrl: 'https://www.alpha-transport-alex.com',
     },
   },
 

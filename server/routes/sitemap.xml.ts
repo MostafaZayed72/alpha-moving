@@ -2,7 +2,7 @@ import { getEgyptTodayDate, getPublishedArticles } from '../../app/data/business
 
 export default defineEventHandler((event) => {
   const config = useRuntimeConfig()
-  const siteUrl = (config.public.siteUrl || 'https://alpha-moving.com').replace(/\/$/, '')
+  const siteUrl = (config.public.siteUrl || 'https://www.alpha-transport-alex.com').replace(/\/$/, '')
   const today = getEgyptTodayDate()
 
   const staticRoutes = [

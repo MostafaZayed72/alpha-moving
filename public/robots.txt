@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elhagmohamedelzaeem.com/sitemap.xml
+Sitemap: https://www.alpha-transport-alex.com/sitemap.xml
