@@ -30,22 +30,22 @@ function closeMenu() {
       >
         <BrandLogo size="md" />
         <div class="hidden sm:block">
-          <div class="text-base font-bold text-red-950 dark:text-amber-300">
+          <div class="text-lg font-bold leading-tight text-red-950 dark:text-amber-300">
             {{ businessInfo.name }}
           </div>
-          <div class="text-[11px] font-medium text-stone-600 dark:text-stone-300">
+          <div class="text-xs font-semibold text-stone-600 dark:text-stone-300">
             السيوف • الإسكندرية
           </div>
         </div>
       </NuxtLink>
 
       <!-- Desktop Nav -->
-      <nav class="hidden items-center gap-7 lg:flex" aria-label="التنقل الرئيسي">
+      <nav class="hidden items-center gap-2 lg:flex" aria-label="التنقل الرئيسي">
         <NuxtLink
           v-for="link in navLinks"
           :key="link.to"
           :to="link.to"
-          class="text-sm font-semibold text-stone-700 transition-colors hover:text-red-800 dark:text-stone-200 dark:hover:text-amber-400"
+          class="rounded-xl px-3.5 py-2 text-[15px] font-semibold text-stone-700 transition-colors hover:bg-red-950/5 hover:text-red-800 dark:text-stone-100 dark:hover:bg-white/10 dark:hover:text-amber-400"
         >
           {{ link.label }}
         </NuxtLink>
@@ -55,7 +55,7 @@ function closeMenu() {
       <div class="flex items-center gap-2.5">
         <a
           :href="businessInfo.phones[0].tel"
-          class="hidden items-center gap-2 rounded-xl bg-gradient-to-l from-red-800 to-red-900 px-4 py-2 text-sm font-semibold text-amber-300 ring-1 ring-amber-400/40 shadow-sm shadow-red-950/20 transition hover:from-red-700 hover:to-red-800 sm:inline-flex"
+          class="hidden items-center gap-2 rounded-xl bg-gradient-to-l from-red-800 to-red-900 px-4 py-2.5 text-[15px] font-bold text-amber-300 ring-1 ring-amber-400/40 shadow-sm shadow-red-950/20 transition hover:from-red-700 hover:to-red-800 sm:inline-flex"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"

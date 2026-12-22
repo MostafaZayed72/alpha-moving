@@ -22,10 +22,27 @@
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
   }
 
   body {
-    @apply bg-[#fdfbf7] text-stone-900 antialiased transition-colors duration-300 selection:bg-amber-500/25 selection:text-red-950 dark:bg-crimson-950 dark:text-stone-100 dark:selection:text-amber-200;
+    @apply bg-[#fdfbf7] font-medium text-stone-900 antialiased transition-colors duration-300 selection:bg-amber-500/25 selection:text-red-950 dark:bg-crimson-950 dark:text-stone-100 dark:selection:text-amber-200;
+  }
+
+  button,
+  [role="button"],
+  a,
+  select,
+  summary,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
   }
 
   ::-webkit-scrollbar {
