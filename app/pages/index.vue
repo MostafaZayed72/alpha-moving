@@ -45,7 +45,7 @@ useHead({
         priceRange: '$$',
         address: {
           '@type': 'PostalAddress',
-          streetAddress: 'السيوف',
+          streetAddress: 'دوران السيوف بجوار قرية عبدالوهاب، مول النوراس الدور الأول',
           addressLocality: 'الإسكندرية',
           addressRegion: 'الإسكندرية',
           addressCountry: 'EG',
